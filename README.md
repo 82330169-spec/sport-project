@@ -14,3 +14,8 @@ https://github.com/82330169-spec/sport-project
 
 ## Deployment Link
 https://web-sport-project.netlify.app
+
+## Setup Instructions
+
+npm install
+npm start
